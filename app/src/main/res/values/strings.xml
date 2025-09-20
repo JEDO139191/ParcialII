@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Parcial_IIApp</string>
+    <string name="Email">Correo Electrónico</string>
+    <string name="Sign_in">Registrarse</string>
+    <string name="Password">Constraseña</string>
+    <string name="Login">Iniciar Sesion</string>
+    <string name="New_User">Nuevo Usuario</string>
+</resources>
